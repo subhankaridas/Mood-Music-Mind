@@ -4,6 +4,10 @@ const moods = ["Happy", "Sad", "Focus", "Relax", "Angry"];
 
 function MoodGame() {
 
+
+
+
+  
   const [userGuess, setUserGuess] = useState("");
   const [result, setResult] = useState("");
   const [actualMood, setActualMood] = useState("");
